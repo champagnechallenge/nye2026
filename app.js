@@ -17,7 +17,7 @@ nl:{
  photoFail:'Die foto lukte niet. Probeer het nog eens.', welcomeTeam:'Welkom, {n}!', saved:'Opgeslagen',
  you:'Je speelt als', tabGame:'Spel', tabTeam:'Mijn team',
  go:'Tijd voor een challenge!', goLeft:'Nog {l} van de {t} flessen dicht', allEmpty:'Alle flessen zijn leeg!', allEmptySub:'Tijd om de kampioenen te kronen',
- scoreboard:'Stand', howPoints:'Hoe werken de punten? ›', hello:'Hoi {n}!', helloHost:'Hoi spelleider!', liveTitle:'Nu bezig: {n}', liveSub:'{d} van de {n} teams klaar · tik om verder te gaan', savedAs:'✓ Opgeslagen: {v}', stepOf:'Challenge {n} van {t}', pointsTxt:'Per challenge: 1e plaats 10 punten, 2e 8, 3e 6, 4e 5, 5e 4, 6e 3, iedereen die meedoet minstens 2. Gelijk = dezelfde plaats.',
+ scoreboard:'Stand', howPoints:'Hoe werken de punten? ›', hello:'Hoi {n}!', helloHost:'Hoi spelleider!', liveTitle:'Nu bezig: {n}', liveSub:'{d} van de {n} teams klaar · tik om verder te gaan', savedAs:'✓ Opgeslagen: {v}', stepOf:'Challenge {n} van {t}', pointsTxt:'Per challenge krijgt de beste (snelste tijd of meeste kaarsjes) 10 punten, de 2e 8, de 3e 6, de 4e 5, de 5e 4, de 6e 3 en iedereen daarna 2. Gelijke uitslag = dezelfde plaats. Geen uitslag = 0 punten. Wie aan het eind de meeste punten heeft, wint.',
  played:'gespeeld', playedSoFar:'Al gespeeld', playedTxt:'Tik erop om de uitslag te bekijken of te verbeteren.', noTeams:'Nog geen teams.',
  crownTitle:'Genoeg gespeeld? Kroon de kampioenen', crownTxt:'Laat het podium op ieders scherm zien. Je kunt daarna gewoon verder spelen.', crownBtn:'Toon het podium', crownAsk:'Het podium nu op ieders scherm tonen?', crownYes:'Ja, kroon ze', notYet:'Nog niet',
  pickTitle:'Kies een fles', pickTxt:'In elke fles zit een challenge. Lees de hints en kies.', close:'Sluiten', played2:'al gespeeld',
@@ -34,7 +34,7 @@ nl:{
  remove:'Verwijder', removeAsk:'{n} en hun uitslagen verwijderen?', keep:'Houden',
  saveFail:'Opslaan mislukt: {e}',
  nowPlaying:'Nu bezig', lockedBottle:'Maak eerst de huidige challenge af.', shelfTitle:'De flessen', shelfTxt:'Tik op een lege fles om de uitslag terug te zien.', toBoard:'← Stand', backCur:'Terug naar de challenge', enterTitle:'Uitslag invullen', yourResult:'Jullie uitslag', filled:'Ingevuld: {d} van de {n} teams', waitAll:'Zodra alle teams hun uitslag hebben ingevuld, kunnen jullie de uitslag bekijken.', showResult:'Toon de uitslag', forceResult:'Toon de uitslag toch ({m} nog niet ingevuld)', resultOf:'Uitslag · challenge {n}', noResult:'geen uitslag', editResults:'Uitslag aanpassen', doneEdit:'Klaar', busyBottle:'Er is net al een fles geopend.', lastRound:'laatste challenge', hostEnters:'Als spelleider kun je de uitslag van elk team invullen of verbeteren.', netFail:'controleer je verbinding',
- startGame:'Start het spel!', startSub:'{n} teams aangemeld · tik om de flessen vrij te geven', waitTitle:'Even geduld…', waitSub:'De spelleider start zo het spel. Meld je team alvast aan!', notStarted:'Het spel is nog niet begonnen.', gameOn:'Het spel is begonnen! 🍾', hostAlso:'Speel je mee én ben je spelleider? Vul hier de pincode van de spelleider in. Je blijft gewoon in je team.', hostLink:'Spelleider? Log hier in', hostLogin:'Inloggen als spelleider', hostPinLbl:'Pincode spelleider', hostYou:'Je bent spelleider op deze telefoon. Alleen jij kunt het podium tonen, pincodes resetten, teams verwijderen en het spel wissen.', hostOut:'Uitloggen als spelleider',
+ maxTxt:'Stopwatch, max. {m}. Wie het niet haalt, krijgt de maximale tijd.', maxHit:'Maximale tijd bereikt: vul {s} seconden in.', maxShort:'max. {m}', attempts4:'4 pogingen', startGame:'Start het spel!', startSub:'{n} teams aangemeld · tik om de flessen vrij te geven', waitTitle:'Even geduld…', waitSub:'De spelleider start zo het spel. Meld je team alvast aan!', notStarted:'Het spel is nog niet begonnen.', gameOn:'Het spel is begonnen! 🍾', hostAlso:'Speel je mee én ben je spelleider? Vul hier de pincode van de spelleider in. Je blijft gewoon in je team.', hostLink:'Spelleider? Log hier in', hostLogin:'Inloggen als spelleider', hostPinLbl:'Pincode spelleider', hostYou:'Je bent spelleider op deze telefoon. Alleen jij kunt het podium tonen, pincodes resetten, teams verwijderen en het spel wissen.', hostOut:'Uitloggen als spelleider',
  noTeamHost:'Je speelt zelf niet mee met een team.', joinToo:'Zelf ook meedoen', resetPin:'Nieuwe pincode', pinReset:'Pincode aangepast', forgotPin:'Pincode vergeten? Vraag de spelleider om een nieuwe.',
  rulesBtn:'Bekijk alle challenges', rulesTitle:'Alle challenges', podiumWait:'De spelleider kroont de kampioenen.', closeLocal:'Sluiten', youHost:'Spelleider', scoreIn:'Score in', wins:'wint'
 },
@@ -50,7 +50,7 @@ en:{
  photoFail:"That photo didn't work. Try again.", welcomeTeam:'Welcome, {n}!', saved:'Saved',
  you:'Playing as', tabGame:'Game', tabTeam:'My team',
  go:'Time for a challenge!', goLeft:'{l} of {t} bottles still corked', allEmpty:'All bottles are empty!', allEmptySub:'Time to crown the champions',
- scoreboard:'Standings', howPoints:'How do points work? ›', hello:'Hi {n}!', helloHost:'Hi game host!', liveTitle:'Now playing: {n}', liveSub:'{d} of {n} teams done · tap to continue', savedAs:'✓ Saved: {v}', stepOf:'Challenge {n} of {t}', pointsTxt:'Each challenge: 1st place 10 points, 2nd 8, 3rd 6, 4th 5, 5th 4, 6th 3, everyone who played at least 2. Ties share the place.',
+ scoreboard:'Standings', howPoints:'How do points work? ›', hello:'Hi {n}!', helloHost:'Hi game host!', liveTitle:'Now playing: {n}', liveSub:'{d} of {n} teams done · tap to continue', savedAs:'✓ Saved: {v}', stepOf:'Challenge {n} of {t}', pointsTxt:'Each challenge: the best team (fastest time or most candles) gets 10 points, 2nd 8, 3rd 6, 4th 5, 5th 4, 6th 3 and everyone after that 2. Same result = same place. No result = 0 points. Most points at the end wins.',
  played:'played', playedSoFar:'Played so far', playedTxt:'Tap one to check or fix its results.', noTeams:'No teams yet.',
  crownTitle:'Had enough? Crown the champions', crownTxt:'Shows the podium on every screen. You can keep playing afterwards.', crownBtn:'Show the podium', crownAsk:'Show the podium on every screen now?', crownYes:'Yes, crown them', notYet:'Not yet',
  pickTitle:'Pick a bottle', pickTxt:'Every bottle hides a challenge. Read the hints and choose.', close:'Close', played2:'already played',
@@ -67,67 +67,67 @@ en:{
  remove:'Remove', removeAsk:'Remove {n} and their results?', keep:'Keep',
  saveFail:'Could not save: {e}',
  nowPlaying:'Now playing', lockedBottle:'Finish the current challenge first.', shelfTitle:'The bottles', shelfTxt:'Tap an open bottle to see its results.', toBoard:'← Standings', backCur:'Back to the challenge', enterTitle:'Enter results', yourResult:'Your result', filled:'Entered: {d} of {n} teams', waitAll:'As soon as every team has entered its result, you can all see the results.', showResult:'Show the results', forceResult:'Show the results anyway ({m} still missing)', resultOf:'Results · challenge {n}', noResult:'no result', editResults:'Edit results', doneEdit:'Done', busyBottle:'Someone just opened a bottle.', lastRound:'last challenge', hostEnters:'As game host you can enter or fix any team’s result.', netFail:'check your connection',
- startGame:'Start the game!', startSub:'{n} teams signed up · tap to unlock the bottles', waitTitle:'Hang tight…', waitSub:'The game host will start the game soon. Sign up your team!', notStarted:"The game hasn't started yet.", gameOn:'The game has started! 🍾', hostAlso:'Playing in a team and hosting? Enter the host PIN here. You stay in your team.', hostLink:'Game host? Log in here', hostLogin:'Log in as game host', hostPinLbl:'Host PIN', hostYou:'You are the game host on this phone. Only you can show the podium, reset PINs, remove teams and reset the game.', hostOut:'Log out as host',
+ maxTxt:'Stopwatch, max {m}. Not done in time? You get the maximum time.', maxHit:'Time limit reached: enter {s} seconds.', maxShort:'max {m}', attempts4:'4 attempts', startGame:'Start the game!', startSub:'{n} teams signed up · tap to unlock the bottles', waitTitle:'Hang tight…', waitSub:'The game host will start the game soon. Sign up your team!', notStarted:"The game hasn't started yet.", gameOn:'The game has started! 🍾', hostAlso:'Playing in a team and hosting? Enter the host PIN here. You stay in your team.', hostLink:'Game host? Log in here', hostLogin:'Log in as game host', hostPinLbl:'Host PIN', hostYou:'You are the game host on this phone. Only you can show the podium, reset PINs, remove teams and reset the game.', hostOut:'Log out as host',
  noTeamHost:"You're not playing in a team yourself.", joinToo:'Join a team too', resetPin:'New PIN', pinReset:'PIN changed', forgotPin:'Forgot your PIN? Ask the game host for a new one.',
  rulesBtn:'See all challenges', rulesTitle:'All challenges', podiumWait:'The game host crowns the champions.', closeLocal:'Close', youHost:'Game host', scoreIn:'Score in', wins:'wins'
 }};
 
 /* ---------------- Challenges ---------------- */
 const CH = [
- {id:'c1',dir:1,timer:60,
-  nl:{hint:'Neem je luidste stem mee',name:'Blaas het jaar uit',goal:'Meeste kaarsjes uit in 60 seconden',unit:'kaarsjes',
-   how:['Zet 10 waxinelichtjes op een rij op tafel en steek ze aan. Ga achter een lijn staan, ongeveer een meter van de tafel.','Je mag alleen blazen terwijl je “GELUKKIG NIEUWJAAR!” roept. Geen kreet, dan ook niet blazen.','Wissel na elke kreet af met je teamgenoot. Tel hoeveel kaarsjes uit zijn als de tijd om is.'],
-   need:'10 waxinelichtjes, een lange aansteker',kid:'mogen een halve meter dichterbij staan.'},
-  en:{hint:'Bring your loudest voice',name:'Blow Out the Year',goal:'Most candles out in 60 seconds',unit:'candles',
-   how:['Line up 10 tealights on a table and light them. Players stand behind a line about a metre away.','You may only blow while shouting “HAPPY NEW YEAR!” at the candles. No shout, no blow.','Partners take turns, one shout each. Count the candles that are out when time is up.'],
-   need:'10 tealights, a long lighter',kid:'may stand half a metre closer.'}},
- {id:'c2',dir:-1,timer:0,
+ {id:'c1',dir:1,timer:0,notimer:true,
+  nl:{hint:'Neem je luidste stem mee',name:'Blaas het jaar uit',goal:'Meeste kaarsjes uit in 4 pogingen',unit:'kaarsjes',
+   how:['Zet 10 waxinelichtjes op een rij op tafel en steek ze aan. Blijf met je gezicht ongeveer 30 centimeter van de kaarsjes.','Blazen mag niet! Roep “GELUKKIG NIEUWJAAR!” naar de kaarsjes: alleen de adem van je kreet telt. Lippen tuiten zoals bij blazen is verboden. Eén kreet is één poging: speler 1, dan speler 2, en dan nog een keer allebei. Ieder heeft dus 2 pogingen.','Uitgeblazen kaarsjes worden niet opnieuw aangestoken. Tel na de 4 pogingen hoeveel kaarsjes er uit zijn.'],
+   need:'10 waxinelichtjes per team, een lange aansteker',kid:'mogen iets dichterbij komen.'},
+  en:{hint:'Bring your loudest voice',name:'Blow Out the Year',goal:'Most candles out in 4 attempts',unit:'candles',
+   how:['Line up 10 tealights on a table and light them. Keep your face about 30 centimetres from the candles.','No blowing! Shout “HAPPY NEW YEAR!” at the candles: only the breath of your shout counts. Pursing your lips like blowing is not allowed. One shout is one attempt: player 1, then player 2, then both once more. So each player gets 2 attempts.','Candles that are out are not relit. After the 4 attempts, count how many candles are out.'],
+   need:'10 tealights per team, a long lighter',kid:'may come a bit closer.'}},
+ {id:'c2',dir:-1,timer:0,max:90,
   nl:{hint:'Je gezicht doet al het werk',name:'Koekjesgezicht',goal:'Snelste duo dat allebei het koekje opeet',unit:'sec',
-   how:['Doe allebei je hoofd achterover en leg een koekje op je voorhoofd.','Op “start” wiebel je het koekje naar je mond, alleen met je gezichtsspieren. Geen handen, geen hulp.','Valt het koekje? Leg het terug op je voorhoofd. De klok stopt als jullie allebei je koekje op hebben. Niet gelukt binnen 90 seconden? Vul dan 90 in.'],
+   how:['Doe allebei je hoofd achterover en leg een koekje op je voorhoofd.','Op “start” wiebel je het koekje naar je mond, alleen met je gezichtsspieren. Geen handen, geen hulp.','Valt het koekje? Leg het terug op je voorhoofd. De klok stopt als jullie allebei je koekje op hebben.'],
    need:'2 koekjes per speler, plus reserve'},
   en:{hint:'Your face does all the work',name:'Cookie Face',goal:'Fastest duo to eat both cookies',unit:'sec',
-   how:['Both players tilt their head back and put a cookie on their forehead.','On “go”, wiggle the cookie down to your mouth using only your face. No hands, no help.','Dropped it? Back on the forehead. The clock stops when both cookies are eaten. Not done in 90 seconds? Score 90.'],
+   how:['Both players tilt their head back and put a cookie on their forehead.','On “go”, wiggle the cookie down to your mouth using only your face. No hands, no help.','Dropped it? Back on the forehead. The clock stops when both cookies are eaten.'],
    need:'2 cookies per player, plus spares'}},
- {id:'c4',dir:-1,timer:0,
+ {id:'c4',dir:-1,timer:0,max:90,
   nl:{hint:'De hype van 2016 is terug',name:'Flessenflip',goal:'Snelste duo dat het flesje allebei rechtop laat landen',unit:'sec',
-   how:['Vul een plastic flesje voor een derde met water en draai de dop goed dicht.','Op “start” gooit speler 1 het flesje met één draai omhoog, net zo lang tot het rechtop landt. Dan is speler 2 aan de beurt.','De klok stopt zodra het flesje bij jullie allebei rechtop is geland. Niet gelukt binnen 2 minuten? Vul dan 120 in.'],
+   how:['Vul een plastic flesje voor een derde met water en draai de dop goed dicht.','Op “start” gooit speler 1 het flesje met één draai omhoog, net zo lang tot het rechtop landt. Dan is speler 2 aan de beurt.','De klok stopt zodra het flesje bij jullie allebei rechtop is geland.'],
    need:'1 klein plastic flesje water'},
   en:{hint:'The 2016 hype is back',name:'Bottle Flip',goal:'Fastest duo to both land the bottle upright',unit:'sec',
-   how:['Fill a plastic bottle about a third with water and close it tight.','On “go”, player 1 flips the bottle until it lands standing up. Then it’s player 2’s turn.','The clock stops as soon as you have both landed it upright. Not done in 2 minutes? Score 120.'],
+   how:['Fill a plastic bottle about a third with water and close it tight.','On “go”, player 1 flips the bottle until it lands standing up. Then it’s player 2’s turn.','The clock stops as soon as you have both landed it upright.'],
    need:'1 small plastic water bottle'}},
- {id:'c8',dir:-1,timer:0,
+ {id:'c8',dir:-1,timer:0,max:90,
   nl:{hint:'Je komt héél dicht bij je teamgenoot',name:'Sandwichrace',goal:'Snelste rondje over het parcours',unit:'sec',
    how:['Jullie zijn het brood, de bal is het beleg. Klem samen een bal tussen jullie in: buik, schouders, rug of billen, alles mag. Handen op je rug.','Loop zo het parcours: rond de eettafel en terug, of de route die de spelleider uitzet.','Onderweg van houding wisselen mag, zolang de bal niet valt. Valt hij toch? Terug naar de start. De klok stopt bij de finish.'],
    need:'Een bal (strandbal of voetbal), iets om een parcours uit te zetten'},
   en:{hint:"You'll get very close to your teammate",name:'Sandwich Race',goal:'Fastest lap of the course',unit:'sec',
-   how:['You are the bread, the ball is the filling. Hold a ball between the two of you: bellies, shoulders, backs or bums, anything goes. Hands behind your backs.','Walk the course: round the dinner table and back, or whatever route the hosts mark out.','Switching positions on the way is fine, as long as the ball stays up. Drop it? Back to the start. The clock stops at the finish.'],
+   how:['You are the bread, the ball is the filling. Hold a ball between the two of you: bellies, shoulders, backs or bums, anything goes. Hands behind your backs.','Walk the course: round the dinner table and back, or whatever route the game host marks out.','Switching positions on the way is fine, as long as the ball stays up. Drop it? Back to the start. The clock stops at the finish.'],
    need:'A ball (beach ball or football), something to mark a course'}},
- {id:'c10',dir:-1,timer:0,
+ {id:'c10',dir:-1,timer:0,max:120,
   nl:{hint:'Kweek een snor in 3 seconden',name:'Rietjessnor',goal:'Snelste duo met 5 rietjes in de fles',unit:'sec',
-   how:['Leg 5 rietjes op tafel en zet een lege fles een paar stappen verderop.','Pak een rietje op door het als een snor tussen je neus en bovenlip te klemmen. Geen handen, geen voeten en niet in je mond.','Breng het naar de fles en laat het erin vallen. Wissel na elk rietje af. Valt het onderweg? Pak het weer op met je snor. De klok stopt als alle 5 rietjes in de fles zitten.'],
+   how:['Leg 5 rietjes op de rand van de tafel, half over de rand, en zet een lege fles een paar stappen verderop.','Pak een rietje op door het als een snor tussen je neus en bovenlip te klemmen. Geen handen, geen voeten en niet in je mond.','Breng het naar de fles en laat het erin vallen. Wissel na elk rietje af. Valt het onderweg? Leg het terug op de rand van de tafel en probeer opnieuw. De klok stopt als alle 5 rietjes in de fles zitten.'],
    need:'5 rietjes, een lege fles'},
   en:{hint:'Grow a moustache in 3 seconds',name:'Straw Moustache',goal:'Fastest duo to get 5 straws in the bottle',unit:'sec',
-   how:['Put 5 straws on the table and an empty bottle a few steps away.','Pick up a straw by clamping it between your nose and upper lip, like a moustache. No hands, no feet, no putting it in your mouth.','Walk it over and drop it into the bottle. Partners take turns, one straw each. Dropped on the way? Pick it up again, moustache-style. The clock stops when all 5 are in.'],
+   how:['Lay 5 straws on the edge of the table, sticking out halfway, and put an empty bottle a few steps away.','Pick up a straw by clamping it between your nose and upper lip, like a moustache. No hands, no feet, no putting it in your mouth.','Walk it over and drop it into the bottle. Take turns, one straw each. Dropped it? Put it back on the edge of the table and try again. The clock stops when all 5 are in the bottle.'],
    need:'5 straws, an empty bottle'}},
- {id:'c11',dir:-1,timer:0,
+ {id:'c11',dir:-1,timer:0,max:90,
   nl:{hint:'Picasso, maar dan zonder handen',name:'Mondkunst',goal:'Snelst getekende sneeuwpop',unit:'sec',
-   how:['Leg een vel papier op tafel. Neem een stift in je mond en doe je handen op je rug.','Speler 1 tekent de 3 bollen van een sneeuwpop en geeft de stift zonder handen door aan speler 2. Speler 2 tekent 2 ogen, een wortelneus en een hoed.','De klok stopt als de sneeuwpop af is. De groep beslist of het echt een sneeuwpop is.'],
-   need:'Een stift per team (of veeg hem schoon), papier'},
+   how:['Leg een vel papier op tafel. Neem een stift in je mond en doe je handen op je rug.','Speler 1 tekent de 3 bollen van een sneeuwpop en legt de stift op tafel. Speler 2 pakt hem met de mond op en tekent 2 ogen, een wortelneus en een hoed.','De klok stopt als de sneeuwpop af is. De groep beslist of het echt een sneeuwpop is.'],
+   need:'2 stiften per team (één per speler), papier'},
   en:{hint:'Picasso, but hands-free',name:'Mouth Art',goal:'Fastest finished snowman',unit:'sec',
-   how:['Put a sheet of paper on the table. Hold a marker in your mouth. Hands behind your back.','Draw a snowman together: player 1 draws the 3 snowballs, then passes the marker (no hands!) to player 2, who adds 2 eyes, a carrot nose and a hat.','The clock stops when the snowman is complete. The group decides if it counts as a snowman.'],
-   need:'A marker per team (or wipe it clean), paper'}},
- {id:'c12',dir:-1,timer:0,
+   how:['Put a sheet of paper on the table. Hold a marker in your mouth. Hands behind your back.','Player 1 draws the 3 snowballs and puts the marker down. Player 2 picks up their own marker with their mouth and adds 2 eyes, a carrot nose and a hat.','The clock stops when the snowman is complete. The group decides if it counts as a snowman.'],
+   need:'2 markers per team (one per player), paper'}},
+ {id:'c12',dir:-1,timer:0,max:120,
   nl:{hint:'Puffen, blazen en tillen',name:'Ballonlift',goal:'Snelste duo dat alle 6 bekers in elkaar zet',unit:'sec',
    how:['Zet 6 bekers rechtop op een rij. Ieder krijgt een ballon.','Stop je ballon in een beker en blaas hem op tot hij de beker van binnen vastklemt. Til de beker zo op en zet hem in de laatste beker van de rij.','Ga door tot alle 6 bekers in één stapel staan. Raak de bekers nooit met je handen aan. Wissel na elke beker af. Valt er een? Blaas opnieuw en probeer het nog eens.'],
    need:'6 plastic bekers, een ballon per speler'},
   en:{hint:'Huff, puff and lift',name:'Balloon Lift',goal:'Fastest duo to nest all 6 cups',unit:'sec',
-   how:['Put 6 cups upright in a row on the table. Each player gets a balloon.','Put the balloon in a cup and blow until it grips the cup from the inside. Lift the cup and drop it into the last cup of the row.','Keep going until all 6 cups sit inside each other in one stack. Never touch a cup with your hands. Partners take turns, one cup each. Dropped one? Blow it back up and try again.'],
+   how:['Put 6 cups upright in a row on the table. Each player gets a balloon.','Put the balloon in a cup and blow until it grips the cup from the inside. Lift the cup and drop it into the last cup of the row.','Keep going until all 6 cups sit inside each other in one stack. Never touch a cup with your hands. Take turns, one cup each. Dropped one? Blow it back up and try again.'],
    need:'6 plastic cups, a balloon per player'}},
- {id:'c13',dir:-1,timer:0,
-  nl:{hint:'Er wordt vanavond gebeten',name:'Uit vissen',goal:'Snelste duo dat het koekje vangt',unit:'sec',
+ {id:'c13',dir:-1,timer:0,max:90,
+  nl:{hint:'Vissen naar een hapje',name:'Uit vissen',goal:'Snelste duo dat het koekje vangt',unit:'sec',
    how:['Knoop een koekje aan een touwtje en maak het touwtje vast aan een zwembadnoodle: dat is je hengel.','De visser wordt geblinddoekt en houdt de hengel vast. De ander zit op een stoel en mag niet naar het koekje toe bewegen of iets aanraken. Alleen aanwijzingen geven mag: links, lager, stop!','De klok stopt als het koekje eraf gebeten is.'],
    need:'Zwembadnoodle, touw, koekjes, een blinddoek of sjaal, een stoel'},
-  en:{hint:"Something's biting tonight",name:'Gone Fishing',goal:'Fastest duo to land the cookie',unit:'sec',
+  en:{hint:'Fishing for a snack',name:'Gone Fishing',goal:'Fastest duo to land the cookie',unit:'sec',
    how:["Tie a cookie to a string on the end of a pool noodle: that's your fishing rod.",'The angler is blindfolded and holds the rod. The partner sits on a chair and may not move towards the cookie or touch anything. Only directions allowed: left, lower, stop!','The clock stops when the seated partner bites off the cookie.'],
    need:'Pool noodle, string, cookies, a blindfold or scarf, a chair'}}
 ];
@@ -317,7 +317,8 @@ function renderCard(){
     h += `<div class="ctop"><button class="back" data-act="peek">${t('toBoard')}</button><span class="n">${t('stepOf', {n: roundNo(c), t: CH.length})}</span></div>`;
     h += `<div class="chero"><div class="hint">“${esc(x.hint)}”</div><h2>${esc(x.name)}</h2><span class="goal">${esc(x.goal)}</span></div>`;
     h += `<ol class="steps">${x.how.map(y => `<li>${esc(y)}</li>`).join('')}</ol><div class="facts" style="margin-top:14px"><div class="fact"><b>${t('youNeed')}</b><span>${esc(x.need)}</span></div>${x.kid ? `<div class="fact"><b>${t('minis')}</b><span>${esc(x.kid)}</span></div>` : ''}</div>`;
-    h += `<div class="timer"><div id="tclock"></div><div class="bs"><button class="btn" data-act="tgo" id="tgo"></button><button class="ghost" data-act="treset">${t('reset')}</button></div><p>${c.timer ? t('countdownTxt') : t('stopwatchTxt').split('.')[0] + '.'}</p></div>`;
+    if (!c.notimer) h += `<div class="timer"><div id="tclock"></div><div class="bs"><button class="btn" data-act="tgo" id="tgo"></button><button class="ghost" data-act="treset">${t('reset')}</button></div><p>${c.timer ? t('countdownTxt') : t('maxTxt', {m: fmt(c.max)})}</p></div>`;
+    else h += '<div style="height:22px"></div>';
     h += `<div class="entry"><h3>${hostOk ? t('enterTitle') : t('yourResult')}</h3><p class="sub">${hostOk ? t('hostEnters') + ' ' : ''}${winTxt(c)}</p>`;
     if (hostOk) h += teamList().map(tm => scoreRow(c, tm)).join('');
     else if (m) { const s = scoreOf(c.id, m.id); h += `<div class="mine"><label class="unitbox"><input id="myscore" inputmode="decimal" value="${s ? num(s.v) : ''}" placeholder="0" aria-label="${t('yourResult')}"><span>${esc(x.unit)}</span></label><button class="btn" data-act="savemine">${t('save')}</button></div>${s ? `<p class="saved">${t('savedAs', {v: num(s.v) + ' ' + esc(x.unit)})}</p>` : ''}` }
@@ -341,8 +342,13 @@ function tDraw(){
   if (c.timer) {
     const left = Math.max(0, c.timer - e); el.textContent = fmt(left); el.classList.toggle('hot', left <= 10 && left > 0);
     if (T0.run) { const s = Math.ceil(left); if (s !== T0.last) { T0.last = s; if (s <= 3 && s > 0) beep(880, .15) } if (left <= 0) { T0.run = false; T0.acc = c.timer * 1000; beep(520, .9); toast(t('timeUp')); keepAwake(false) } }
-  } else el.textContent = e.toFixed(1).replace('.', lang === 'nl' ? ',' : '.') + 's';
-  b.textContent = T0.run ? (c.timer ? t('pause') : t('stop')) : (tEl() > 0 && !(c.timer && e >= c.timer) ? t('resume') : t('start'));
+  } else {
+    if (c.max && T0.run && e >= c.max) { T0.run = false; T0.acc = c.max * 1000; beep(520, .9); toast(t('maxHit', {s: c.max})); keepAwake(false) }
+    const shown = c.max ? Math.min(e, c.max) : e;
+    el.textContent = shown.toFixed(1).replace('.', lang === 'nl' ? ',' : '.') + 's';
+    el.classList.toggle('hot', !!c.max && T0.run && c.max - e <= 10);
+  }
+  b.textContent = T0.run ? (c.timer ? t('pause') : t('stop')) : (tEl() > 0 && !(c.timer && e >= c.timer) && !(c.max && e >= c.max) ? t('resume') : t('start'));
 }
 setInterval(() => { if (T0.run) tDraw() }, 100);
 
@@ -382,7 +388,7 @@ function renderTeamTab(){
 
 function renderRules(on){
   const el = $('#rules'); el.hidden = !on; if (!on) { el.innerHTML = ''; return }
-  el.innerHTML = `<div class="in"><div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px"><h2 style="font-size:clamp(34px,9vw,46px);color:var(--ch)">${t('rulesTitle')}</h2><button class="ghost" data-act="rulesclose">${t('close')}</button></div>${CH.map((c, i) => { const x = L(c); return `<div class="rc"><div class="hint">${i + 1} · “${esc(x.hint)}”</div><h3>${esc(x.name)}</h3><span class="goal">${esc(x.goal)}</span><ol>${x.how.map(y => `<li>${esc(y)}</li>`).join('')}</ol><div class="facts"><div class="fact"><b>${t('youNeed')}</b><span>${esc(x.need)}</span></div>${x.kid ? `<div class="fact"><b>${t('minis')}</b><span>${esc(x.kid)}</span></div>` : ''}<div class="fact"><b>${t('scoreIn')}</b><span>${esc(x.unit)} · ${c.dir > 0 ? t('highest') : t('lowest')} ${t('wins')} · ${c.timer ? '60 s' : 'stopwatch'}</span></div></div></div>` }).join('')}<button class="btn" data-act="rulesclose" style="width:100%;min-height:52px">${t('close')}</button></div>`;
+  el.innerHTML = `<div class="in"><div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px"><h2 style="font-size:clamp(34px,9vw,46px);color:var(--ch)">${t('rulesTitle')}</h2><button class="ghost" data-act="rulesclose">${t('close')}</button></div>${CH.map((c, i) => { const x = L(c); return `<div class="rc"><div class="hint">${i + 1} · “${esc(x.hint)}”</div><h3>${esc(x.name)}</h3><span class="goal">${esc(x.goal)}</span><ol>${x.how.map(y => `<li>${esc(y)}</li>`).join('')}</ol><div class="facts"><div class="fact"><b>${t('youNeed')}</b><span>${esc(x.need)}</span></div>${x.kid ? `<div class="fact"><b>${t('minis')}</b><span>${esc(x.kid)}</span></div>` : ''}<div class="fact"><b>${t('scoreIn')}</b><span>${esc(x.unit)} · ${c.dir > 0 ? t('highest') : t('lowest')} ${t('wins')} · ${c.max ? t('maxShort', {m: fmt(c.max)}) : t('attempts4')}</span></div></div></div>` }).join('')}<button class="btn" data-act="rulesclose" style="width:100%;min-height:52px">${t('close')}</button></div>`;
 }
 
 function renderLogin(){
@@ -521,7 +527,7 @@ document.addEventListener('click', e => {
     startgame(){ if (!hostOk) return; put('game', 'status', {started: true, at: Date.now()}); toast(t('gameOn')) },
     openpick(){ if (a.disabled || !started()) return; picking = true; ask = null; render(); $('#pick').scrollTo(0, 0) },
     closepick(){ picking = false; render() },
-    tgo(){ const c = CH.find(x => x.id === T0.cid); if (T0.run) { T0.acc = tEl(); T0.run = false; keepAwake(false) } else { if (c.timer && tEl() >= c.timer * 1000) T0.acc = 0; T0.t0 = performance.now(); T0.run = true; T0.last = -1; beep(660, .12); keepAwake(true) } tDraw() },
+    tgo(){ const c = CH.find(x => x.id === T0.cid); if (T0.run) { T0.acc = tEl(); T0.run = false; keepAwake(false) } else { if ((c.timer && tEl() >= c.timer * 1000) || (c.max && tEl() >= c.max * 1000)) T0.acc = 0; T0.t0 = performance.now(); T0.run = true; T0.last = -1; beep(660, .12); keepAwake(true) } tDraw() },
     treset(){ T0 = {cid: T0.cid, run: false, t0: 0, acc: 0, last: -1}; keepAwake(false); tDraw() },
     finish(){ const c = current(); if (!c) return; T0.run = false; keepAwake(false); ask = null; view = c.id; editRes = false; put('rounds', c.id, {...S.rounds[c.id], done: true}); scrollTo(0, 0) },
     peek(){ peek = true; render(); scrollTo(0, 0) },
@@ -555,7 +561,8 @@ document.addEventListener('change', e => {
   const i = e.target; if (!i.classList.contains('live')) return;
   const cid = i.dataset.c, tid = i.dataset.t, raw = i.value.trim().replace(',', '.');
   if (raw === '') { if (S.scores[cid + '_' + tid]) del('scores', cid + '_' + tid); return }
-  const v = parseFloat(raw); if (!Number.isFinite(v)) { toast(t('notNumber')); return }
+  let v = parseFloat(raw); if (!Number.isFinite(v)) { toast(t('notNumber')); return }
+  const cc = CH.find(x => x.id === cid); if (cc && cc.max && v > cc.max) { v = cc.max; toast(t('maxHit', {s: cc.max})) }
   put('scores', cid + '_' + tid, {cid, tid, v});
 });
 $('#card').addEventListener('focusout', () => setTimeout(() => { if (!busy('#card')) renderCard() }, 0));
@@ -564,7 +571,8 @@ function saveMine(){
   const c = current(), m = me(), i = $('#myscore'); if (!c || !m || !i) return;
   const raw = i.value.trim().replace(',', '.');
   if (raw === '') { if (scoreOf(c.id, m.id)) del('scores', c.id + '_' + m.id); return }
-  const v = parseFloat(raw); if (!Number.isFinite(v)) { toast(t('notNumber')); return }
+  let v = parseFloat(raw); if (!Number.isFinite(v)) { toast(t('notNumber')); return }
+  if (c.max && v > c.max) { v = c.max; toast(t('maxHit', {s: c.max})) }
   i.blur(); put('scores', c.id + '_' + m.id, {cid: c.id, tid: m.id, v});
 }
 
