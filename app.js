@@ -34,7 +34,7 @@ nl:{
  remove:'Verwijder', removeAsk:'{n} en hun uitslagen verwijderen?', keep:'Houden',
  saveFail:'Opslaan mislukt: {e}',
  nowPlaying:'Nu bezig', lockedBottle:'Maak eerst de huidige challenge af.', shelfTitle:'De flessen', shelfTxt:'Tik op een lege fles om de uitslag terug te zien.', toBoard:'← Stand', backCur:'Terug naar de challenge', enterTitle:'Uitslag invullen', yourResult:'Jullie uitslag', filled:'Ingevuld: {d} van de {n} teams', waitAll:'Zodra alle teams hun uitslag hebben ingevuld, kunnen jullie de uitslag bekijken.', showResult:'Toon de uitslag', forceResult:'Toon de uitslag toch ({m} nog niet ingevuld)', resultOf:'Uitslag · challenge {n}', noResult:'geen uitslag', editResults:'Uitslag aanpassen', doneEdit:'Klaar', busyBottle:'Er is net al een fles geopend.', lastRound:'laatste challenge', hostEnters:'Als spelleider kun je de uitslag van elk team invullen of verbeteren.', netFail:'controleer je verbinding',
- maxTxt:'Stopwatch, max. {m}. Wie het niet haalt, krijgt de maximale tijd.', maxHit:'Maximale tijd bereikt: vul {s} seconden in.', maxShort:'max. {m}', attempts4:'4 pogingen', startGame:'Start het spel!', startSub:'{n} teams aangemeld · tik om de flessen vrij te geven', waitTitle:'Even geduld…', waitSub:'De spelleider start zo het spel. Meld je team alvast aan!', notStarted:'Het spel is nog niet begonnen.', gameOn:'Het spel is begonnen! 🍾', hostAlso:'Speel je mee én ben je spelleider? Vul hier de pincode van de spelleider in. Je blijft gewoon in je team.', hostLink:'Spelleider? Log hier in', hostLogin:'Inloggen als spelleider', hostPinLbl:'Pincode spelleider', hostYou:'Je bent spelleider op deze telefoon. Alleen jij kunt het podium tonen, pincodes resetten, teams verwijderen en het spel wissen.', hostOut:'Uitloggen als spelleider',
+ maxTxt:'Stopwatch, max. {m}. Wie het niet haalt, krijgt de maximale tijd.', maxHit:'Maximale tijd bereikt: vul {s} seconden in.', maxShort:'max. {m}', attempts4:'4 pogingen', offline:'📶 Geen bereik · alles wordt bewaard en verstuurd zodra er weer verbinding is', sending:'⏳ Versturen… even wachten op bereik', needNet:'Even geen bereik: een fles openen lukt pas als er verbinding is. Probeer het zo nog eens.', savedLocal:'⏳ Bewaard: {v} · wordt verstuurd zodra er bereik is', startGame:'Start het spel!', startSub:'{n} teams aangemeld · tik om de flessen vrij te geven', waitTitle:'Even geduld…', waitSub:'De spelleider start zo het spel. Meld je team alvast aan!', notStarted:'Het spel is nog niet begonnen.', gameOn:'Het spel is begonnen! 🍾', hostAlso:'Speel je mee én ben je spelleider? Vul hier de pincode van de spelleider in. Je blijft gewoon in je team.', hostLink:'Spelleider? Log hier in', hostLogin:'Inloggen als spelleider', hostPinLbl:'Pincode spelleider', hostYou:'Je bent spelleider op deze telefoon. Alleen jij kunt het podium tonen, pincodes resetten, teams verwijderen en het spel wissen.', hostOut:'Uitloggen als spelleider',
  noTeamHost:'Je speelt zelf niet mee met een team.', joinToo:'Zelf ook meedoen', resetPin:'Nieuwe pincode', pinReset:'Pincode aangepast', forgotPin:'Pincode vergeten? Vraag de spelleider om een nieuwe.',
  rulesBtn:'Bekijk alle challenges', rulesTitle:'Alle challenges', podiumWait:'De spelleider kroont de kampioenen.', closeLocal:'Sluiten', youHost:'Spelleider', scoreIn:'Score in', wins:'wint'
 },
@@ -67,7 +67,7 @@ en:{
  remove:'Remove', removeAsk:'Remove {n} and their results?', keep:'Keep',
  saveFail:'Could not save: {e}',
  nowPlaying:'Now playing', lockedBottle:'Finish the current challenge first.', shelfTitle:'The bottles', shelfTxt:'Tap an open bottle to see its results.', toBoard:'← Standings', backCur:'Back to the challenge', enterTitle:'Enter results', yourResult:'Your result', filled:'Entered: {d} of {n} teams', waitAll:'As soon as every team has entered its result, you can all see the results.', showResult:'Show the results', forceResult:'Show the results anyway ({m} still missing)', resultOf:'Results · challenge {n}', noResult:'no result', editResults:'Edit results', doneEdit:'Done', busyBottle:'Someone just opened a bottle.', lastRound:'last challenge', hostEnters:'As game host you can enter or fix any team’s result.', netFail:'check your connection',
- maxTxt:'Stopwatch, max {m}. Not done in time? You get the maximum time.', maxHit:'Time limit reached: enter {s} seconds.', maxShort:'max {m}', attempts4:'4 attempts', startGame:'Start the game!', startSub:'{n} teams signed up · tap to unlock the bottles', waitTitle:'Hang tight…', waitSub:'The game host will start the game soon. Sign up your team!', notStarted:"The game hasn't started yet.", gameOn:'The game has started! 🍾', hostAlso:'Playing in a team and hosting? Enter the host PIN here. You stay in your team.', hostLink:'Game host? Log in here', hostLogin:'Log in as game host', hostPinLbl:'Host PIN', hostYou:'You are the game host on this phone. Only you can show the podium, reset PINs, remove teams and reset the game.', hostOut:'Log out as host',
+ maxTxt:'Stopwatch, max {m}. Not done in time? You get the maximum time.', maxHit:'Time limit reached: enter {s} seconds.', maxShort:'max {m}', attempts4:'4 attempts', offline:'📶 No signal · everything is saved and sent as soon as there is a connection', sending:'⏳ Sending… waiting for signal', needNet:'No signal: opening a bottle needs a connection. Try again in a moment.', savedLocal:'⏳ Saved: {v} · will be sent when there is signal', startGame:'Start the game!', startSub:'{n} teams signed up · tap to unlock the bottles', waitTitle:'Hang tight…', waitSub:'The game host will start the game soon. Sign up your team!', notStarted:"The game hasn't started yet.", gameOn:'The game has started! 🍾', hostAlso:'Playing in a team and hosting? Enter the host PIN here. You stay in your team.', hostLink:'Game host? Log in here', hostLogin:'Log in as game host', hostPinLbl:'Host PIN', hostYou:'You are the game host on this phone. Only you can show the podium, reset PINs, remove teams and reset the game.', hostOut:'Log out as host',
  noTeamHost:"You're not playing in a team yourself.", joinToo:'Join a team too', resetPin:'New PIN', pinReset:'PIN changed', forgotPin:'Forgot your PIN? Ask the game host for a new one.',
  rulesBtn:'See all challenges', rulesTitle:'All challenges', podiumWait:'The game host crowns the champions.', closeLocal:'Close', youHost:'Game host', scoreIn:'Score in', wins:'wins'
 }};
@@ -149,6 +149,15 @@ const t = (k, v = {}) => String(T[lang][k] ?? T.nl[k] ?? k).replace(/\{(\w+)\}/g
 const L = c => c[lang] || c.nl;
 
 function toast(m){ const el = $('#toast'); el.textContent = m; el.style.display = 'block'; clearTimeout(toast.h); toast.h = setTimeout(() => el.style.display = 'none', 3200) }
+const pend = {}, pendingDocs = new Set(); let fromCache = false;
+function quiet(e){ console.warn(e); netBar() }
+function netBar(){
+  const el = $('#net'); if (!el) return; const off = !navigator.onLine, busy = Object.values(pend).some(Boolean);
+  el.hidden = demo || !(off || busy);
+  el.className = off ? 'off' : 'busy';
+  el.textContent = off ? t('offline') : t('sending');
+}
+addEventListener('online', netBar); addEventListener('offline', netBar);
 function fail(e){ console.error(e); toast(t('saveFail', {e: (e && (e.code || e.message)) || t('netFail')})) }
 function put(c, id, d){ S[c] = {...S[c], [id]: d}; render(); Promise.resolve().then(() => api.put(c, id, d)).catch(fail) }
 function del(c, id){ const o = {...S[c]}; delete o[id]; S[c] = o; render(); return Promise.resolve().then(() => api.del(c, id)).catch(fail) }
@@ -159,8 +168,10 @@ async function initFirebase(){
   const base = 'https://www.gstatic.com/firebasejs/10.12.2/';
   const [{initializeApp}, {getAuth, signInAnonymously, onAuthStateChanged}, fs] = await Promise.all([
     import(base + 'firebase-app.js'), import(base + 'firebase-auth.js'), import(base + 'firebase-firestore.js')]);
-  const {getFirestore, doc, collection, setDoc, deleteDoc, onSnapshot, runTransaction} = fs;
-  const app = initializeApp(firebaseConfig), auth = getAuth(app), db = getFirestore(app);
+  const {getFirestore, initializeFirestore, persistentLocalCache, persistentMultipleTabManager, doc, collection, setDoc, deleteDoc, onSnapshot, runTransaction} = fs;
+  const app = initializeApp(firebaseConfig), auth = getAuth(app);
+  let db;
+  try { db = initializeFirestore(app, {localCache: persistentLocalCache({tabManager: persistentMultipleTabManager()})}) } catch (e) { db = getFirestore(app) }
   const p = (...a) => [db, 'parties', PARTY, ...a];
   api = {
     put: (c, id, d) => setDoc(doc(...p(c, id)), d),
@@ -177,8 +188,11 @@ async function initFirebase(){
     if (!u) { signInAnonymously(auth).catch(fail); return }
     if (uid === u.uid) return;
     uid = u.uid;
-    onSnapshot(doc(...p('members', uid)), s => { myTeam = s.exists() ? s.data().teamId : null; memberKnown = true; render() }, fail);
-    COLS.forEach(c => onSnapshot(collection(...p(c)), s => { const o = {}; s.forEach(d => o[d.id] = d.data()); onData(c, o) }, fail));
+    onSnapshot(doc(...p('members', uid)), s => { myTeam = s.exists() ? s.data().teamId : null; memberKnown = true; render() }, quiet);
+    COLS.forEach(c => onSnapshot(collection(...p(c)), {includeMetadataChanges: true}, s => {
+      const o = {}; s.forEach(d => { o[d.id] = d.data(); if (d.metadata.hasPendingWrites) pendingDocs.add(c + '/' + d.id); else pendingDocs.delete(c + '/' + d.id) });
+      pend[c] = s.metadata.hasPendingWrites; fromCache = s.metadata.fromCache; netBar(); onData(c, o);
+    }, quiet));
   });
 }
 async function initDemo(){
@@ -282,10 +296,11 @@ function bottles(shelf){
 function renderRack(){ $('#rack').innerHTML = bottles(false) }
 
 function pop(c, b){
+  if (!demo && !navigator.onLine) { toast(t('needNet')); return }
   sound(); mine.add(c.id);
   document.querySelectorAll('.b').forEach(x => x.disabled = true);
   if (b) { b.classList.add('popping'); for (let i = 0; i < 16; i++) { const s = document.createElement('span'); s.className = 'fz'; const a = -Math.PI / 2 + (Math.random() - .5) * 1.8, r = 50 + Math.random() * 80; s.style.setProperty('--x', Math.cos(a) * r + 'px'); s.style.setProperty('--y', Math.sin(a) * r + 'px'); s.style.animationDelay = Math.random() * .15 + 's'; b.appendChild(s) } }
-  const claimed = api.claim(c.id).then(() => true, e => { mine.delete(c.id); const msg = String(e && e.message); if (msg === 'busy') toast(t('busyBottle')); else if (msg === 'notstarted') toast(t('notStarted')); else fail(e); return false });
+  const claimed = api.claim(c.id).then(() => true, e => { mine.delete(c.id); const msg = String(e && e.message), code = e && e.code; if (msg === 'busy') toast(t('busyBottle')); else if (msg === 'notstarted') toast(t('notStarted')); else if (code === 'unavailable' || code === 'deadline-exceeded' || !navigator.onLine) toast(t('needNet')); else fail(e); return false });
   setTimeout(async () => { const ok = await claimed; picking = false; view = null; peek = false; if (ok) { if (!S.rounds[c.id]) S.rounds = {...S.rounds, [c.id]: {at: Date.now(), done: false}}; T0 = {cid: c.id, run: false, t0: 0, acc: 0, last: -1} } render(); scrollTo(0, 0) }, 900);
 }
 
@@ -321,7 +336,7 @@ function renderCard(){
     else h += '<div style="height:22px"></div>';
     h += `<div class="entry"><h3>${hostOk ? t('enterTitle') : t('yourResult')}</h3><p class="sub">${hostOk ? t('hostEnters') + ' ' : ''}${winTxt(c)}</p>`;
     if (hostOk) h += teamList().map(tm => scoreRow(c, tm)).join('');
-    else if (m) { const s = scoreOf(c.id, m.id); h += `<div class="mine"><label class="unitbox"><input id="myscore" inputmode="decimal" value="${s ? num(s.v) : ''}" placeholder="0" aria-label="${t('yourResult')}"><span>${esc(x.unit)}</span></label><button class="btn" data-act="savemine">${t('save')}</button></div>${s ? `<p class="saved">${t('savedAs', {v: num(s.v) + ' ' + esc(x.unit)})}</p>` : ''}` }
+    else if (m) { const s = scoreOf(c.id, m.id); h += `<div class="mine"><label class="unitbox"><input id="myscore" inputmode="decimal" value="${s ? num(s.v) : ''}" placeholder="0" aria-label="${t('yourResult')}"><span>${esc(x.unit)}</span></label><button class="btn" data-act="savemine">${t('save')}</button></div>${s ? (pendingDocs.has('scores/' + c.id + '_' + m.id) ? `<p class="saved wait">${t('savedLocal', {v: num(s.v) + ' ' + esc(x.unit)})}</p>` : `<p class="saved">${t('savedAs', {v: num(s.v) + ' ' + esc(x.unit)})}</p>`) : ''}` }
     h += `<div class="prog"><b>${t('filled', {d: filled.length, n: req.length})}</b><div class="bar"><i style="width:${req.length ? Math.round(filled.length / req.length * 100) : 0}%"></i></div><div class="chips">${req.map(tm => `<span class="chip${scoreOf(c.id, tm.id) ? ' ok' : ''}">${scoreOf(c.id, tm.id) ? '✓ ' : ''}${esc(tm.name)}</span>`).join('')}</div></div>`;
     if (!missing && req.length) h += `<button class="btn co done" data-act="finish">${t('showResult')}</button>`;
     else { h += `<p class="wait">${t('waitAll')}</p>`; if (hostOk) h += `<button class="ghost done" data-act="finish">${t('forceResult', {m: missing})}</button>` }
@@ -427,6 +442,7 @@ function renderPodium(){
 
 const busy = s => { const a = document.activeElement; return a && a.tagName === 'INPUT' && a.closest(s) };
 function render(){
+  netBar();
   const ready = memberKnown && COLS.every(c => got.has(c));
   $('#loading').hidden = ready;
   $('#demo').hidden = !demo;

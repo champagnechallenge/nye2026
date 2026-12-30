@@ -52,6 +52,10 @@ header{position:sticky;top:0;z-index:6;background:#0B0624e6;-webkit-backdrop-fil
 .lang{display:flex;background:#ffffff1f;border-radius:999px;padding:3px;flex:none}
 .lang button{min-height:32px;padding:0 10px;border-radius:999px;font-size:13px;color:var(--wm);box-shadow:none}
 .lang button.on{background:var(--yel);color:var(--dark)}
+#net{position:sticky;top:58px;z-index:6;text-align:center;font-size:13px;font-weight:800;padding:7px 14px;line-height:1.35}
+#net.off{background:var(--org);color:var(--dark)}
+#net.busy{background:var(--card2);color:#fff}
+.saved.wait{color:var(--yel)}
 #demo{background:var(--red);color:#fff;font-size:13px;font-weight:700;text-align:center;padding:7px 14px;line-height:1.35}
 #demo button{color:#fff;text-decoration:underline;min-height:28px;padding:0 4px;font-size:13px;box-shadow:none}
 
@@ -252,6 +256,7 @@ nav button.on{color:var(--dark);background:var(--yel);box-shadow:0 4px 0 #B9851A
     <div class="lang" role="group" aria-label="Taal / Language"><button data-lang="nl">NL</button><button data-lang="en">EN</button></div>
   </div>
 </header>
+<div id="net" hidden></div>
 
 
 <main class="wrap">
