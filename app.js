@@ -34,7 +34,7 @@ nl:{
  remove:'Verwijder', removeAsk:'{n} en hun uitslagen verwijderen?', keep:'Houden',
  saveFail:'Opslaan mislukt: {e}',
  nowPlaying:'Nu bezig', lockedBottle:'Maak eerst de huidige challenge af.', shelfTitle:'De flessen', shelfTxt:'Tik op een lege fles om de uitslag terug te zien.', toBoard:'← Stand', backCur:'Terug naar de challenge', enterTitle:'Uitslag invullen', yourResult:'Jullie uitslag', filled:'Ingevuld: {d} van de {n} teams', waitAll:'Zodra alle teams hun uitslag hebben ingevuld, kunnen jullie de uitslag bekijken.', showResult:'Toon de uitslag', forceResult:'Toon de uitslag toch ({m} nog niet ingevuld)', resultOf:'Uitslag · challenge {n}', noResult:'geen uitslag', editResults:'Uitslag aanpassen', doneEdit:'Klaar', busyBottle:'Er is net al een fles geopend.', lastRound:'laatste challenge', hostEnters:'Als spelleider kun je de uitslag van elk team invullen of verbeteren.', netFail:'controleer je verbinding',
- maxTxt:'Stopwatch, max. {m}. Wie het niet haalt, krijgt de maximale tijd.', maxHit:'Maximale tijd bereikt: vul {s} seconden in.', maxShort:'max. {m}', attempts4:'4 pogingen', offline:'📶 Geen bereik · alles wordt bewaard en verstuurd zodra er weer verbinding is', sending:'⏳ Versturen… even wachten op bereik', needNet:'Even geen bereik: een fles openen lukt pas als er verbinding is. Probeer het zo nog eens.', savedLocal:'⏳ Bewaard: {v} · wordt verstuurd zodra er bereik is', startGame:'Start het spel!', startSub:'{n} teams aangemeld · tik om de flessen vrij te geven', waitTitle:'Even geduld…', waitSub:'De spelleider start zo het spel. Meld je team alvast aan!', notStarted:'Het spel is nog niet begonnen.', gameOn:'Het spel is begonnen! 🍾', hostAlso:'Speel je mee én ben je spelleider? Vul hier de pincode van de spelleider in. Je blijft gewoon in je team.', hostLink:'Spelleider? Log hier in', hostLogin:'Inloggen als spelleider', hostPinLbl:'Pincode spelleider', hostYou:'Je bent spelleider op deze telefoon. Alleen jij kunt het podium tonen, pincodes resetten, teams verwijderen en het spel wissen.', hostOut:'Uitloggen als spelleider',
+ maxTxt:'Stopwatch, max. {m}. Wie het niet haalt, krijgt de maximale tijd.', maxHit:'Maximale tijd bereikt: vul {s} seconden in.', maxShort:'max. {m}', attempts4:'4 pogingen', draw:'Trek letters en start de klok', drawAgain:'Nieuwe letters (klok opnieuw)', offline:'📶 Geen bereik · alles wordt bewaard en verstuurd zodra er weer verbinding is', sending:'⏳ Versturen… even wachten op bereik', needNet:'Even geen bereik: een fles openen lukt pas als er verbinding is. Probeer het zo nog eens.', savedLocal:'⏳ Bewaard: {v} · wordt verstuurd zodra er bereik is', startGame:'Start het spel!', startSub:'{n} teams aangemeld · tik om de flessen vrij te geven', waitTitle:'Even geduld…', waitSub:'De spelleider start zo het spel. Meld je team alvast aan!', notStarted:'Het spel is nog niet begonnen.', gameOn:'Het spel is begonnen! 🍾', hostAlso:'Speel je mee én ben je spelleider? Vul hier de pincode van de spelleider in. Je blijft gewoon in je team.', hostLink:'Spelleider? Log hier in', hostLogin:'Inloggen als spelleider', hostPinLbl:'Pincode spelleider', hostYou:'Je bent spelleider op deze telefoon. Alleen jij kunt het podium tonen, pincodes resetten, teams verwijderen en het spel wissen.', hostOut:'Uitloggen als spelleider',
  noTeamHost:'Je speelt zelf niet mee met een team.', joinToo:'Zelf ook meedoen', resetPin:'Nieuwe pincode', pinReset:'Pincode aangepast', forgotPin:'Pincode vergeten? Vraag de spelleider om een nieuwe.',
  rulesBtn:'Bekijk alle challenges', rulesTitle:'Alle challenges', podiumWait:'De spelleider kroont de kampioenen.', closeLocal:'Sluiten', youHost:'Spelleider', scoreIn:'Score in', wins:'wint'
 },
@@ -67,7 +67,7 @@ en:{
  remove:'Remove', removeAsk:'Remove {n} and their results?', keep:'Keep',
  saveFail:'Could not save: {e}',
  nowPlaying:'Now playing', lockedBottle:'Finish the current challenge first.', shelfTitle:'The bottles', shelfTxt:'Tap an open bottle to see its results.', toBoard:'← Standings', backCur:'Back to the challenge', enterTitle:'Enter results', yourResult:'Your result', filled:'Entered: {d} of {n} teams', waitAll:'As soon as every team has entered its result, you can all see the results.', showResult:'Show the results', forceResult:'Show the results anyway ({m} still missing)', resultOf:'Results · challenge {n}', noResult:'no result', editResults:'Edit results', doneEdit:'Done', busyBottle:'Someone just opened a bottle.', lastRound:'last challenge', hostEnters:'As game host you can enter or fix any team’s result.', netFail:'check your connection',
- maxTxt:'Stopwatch, max {m}. Not done in time? You get the maximum time.', maxHit:'Time limit reached: enter {s} seconds.', maxShort:'max {m}', attempts4:'4 attempts', offline:'📶 No signal · everything is saved and sent as soon as there is a connection', sending:'⏳ Sending… waiting for signal', needNet:'No signal: opening a bottle needs a connection. Try again in a moment.', savedLocal:'⏳ Saved: {v} · will be sent when there is signal', startGame:'Start the game!', startSub:'{n} teams signed up · tap to unlock the bottles', waitTitle:'Hang tight…', waitSub:'The game host will start the game soon. Sign up your team!', notStarted:"The game hasn't started yet.", gameOn:'The game has started! 🍾', hostAlso:'Playing in a team and hosting? Enter the host PIN here. You stay in your team.', hostLink:'Game host? Log in here', hostLogin:'Log in as game host', hostPinLbl:'Host PIN', hostYou:'You are the game host on this phone. Only you can show the podium, reset PINs, remove teams and reset the game.', hostOut:'Log out as host',
+ maxTxt:'Stopwatch, max {m}. Not done in time? You get the maximum time.', maxHit:'Time limit reached: enter {s} seconds.', maxShort:'max {m}', attempts4:'4 attempts', draw:'Draw letters and start the clock', drawAgain:'New letters (clock restarts)', offline:'📶 No signal · everything is saved and sent as soon as there is a connection', sending:'⏳ Sending… waiting for signal', needNet:'No signal: opening a bottle needs a connection. Try again in a moment.', savedLocal:'⏳ Saved: {v} · will be sent when there is signal', startGame:'Start the game!', startSub:'{n} teams signed up · tap to unlock the bottles', waitTitle:'Hang tight…', waitSub:'The game host will start the game soon. Sign up your team!', notStarted:"The game hasn't started yet.", gameOn:'The game has started! 🍾', hostAlso:'Playing in a team and hosting? Enter the host PIN here. You stay in your team.', hostLink:'Game host? Log in here', hostLogin:'Log in as game host', hostPinLbl:'Host PIN', hostYou:'You are the game host on this phone. Only you can show the podium, reset PINs, remove teams and reset the game.', hostOut:'Log out as host',
  noTeamHost:"You're not playing in a team yourself.", joinToo:'Join a team too', resetPin:'New PIN', pinReset:'PIN changed', forgotPin:'Forgot your PIN? Ask the game host for a new one.',
  rulesBtn:'See all challenges', rulesTitle:'All challenges', podiumWait:'The game host crowns the champions.', closeLocal:'Close', youHost:'Game host', scoreIn:'Score in', wins:'wins'
 }};
@@ -97,11 +97,11 @@ const CH = [
    need:'1 small plastic water bottle'}},
  {id:'c8',dir:-1,timer:0,max:90,
   nl:{hint:'Je komt héél dicht bij je teamgenoot',name:'Sandwichrace',goal:'Snelste rondje over het parcours',unit:'sec',
-   how:['Jullie zijn het brood, de bal is het beleg. Klem samen een bal tussen jullie in: buik, schouders, rug of billen, alles mag. Handen op je rug.','Loop zo het parcours: rond de eettafel en terug, of de route die de spelleider uitzet.','Onderweg van houding wisselen mag, zolang de bal niet valt. Valt hij toch? Terug naar de start. De klok stopt bij de finish.'],
-   need:'Een bal (strandbal of voetbal), iets om een parcours uit te zetten'},
+   how:['Jullie zijn het brood, het beleg is iets ronds: een bal, ballon, sinaasappel, wat er maar ligt. Klem het samen tussen jullie in: buik, schouders, rug of billen, alles mag. Handen op je rug.','Loop zo het parcours: rond de eettafel en terug, of de route die de spelleider uitzet.','Onderweg van houding wisselen mag, zolang het niet valt. Valt het toch? Terug naar de start. De klok stopt bij de finish.'],
+   need:'Iets ronds (bal, ballon, sinaasappel), iets om een parcours uit te zetten'},
   en:{hint:"You'll get very close to your teammate",name:'Sandwich Race',goal:'Fastest lap of the course',unit:'sec',
-   how:['You are the bread, the ball is the filling. Hold a ball between the two of you: bellies, shoulders, backs or bums, anything goes. Hands behind your backs.','Walk the course: round the dinner table and back, or whatever route the game host marks out.','Switching positions on the way is fine, as long as the ball stays up. Drop it? Back to the start. The clock stops at the finish.'],
-   need:'A ball (beach ball or football), something to mark a course'}},
+   how:['You are the bread, the filling is something round: a ball, a balloon, an orange, whatever is around. Hold it between the two of you: bellies, shoulders, backs or bums, anything goes. Hands behind your backs.','Walk the course: round the dinner table and back, or whatever route the game host marks out.','Switching positions on the way is fine, as long as it doesn’t drop. Dropped it? Back to the start. The clock stops at the finish.'],
+   need:'Something round (ball, balloon, orange), something to mark a course'}},
  {id:'c10',dir:-1,timer:0,max:120,
   nl:{hint:'Kweek een snor in 3 seconden',name:'Rietjessnor',goal:'Snelste duo met 5 rietjes in de fles',unit:'sec',
    how:['Leg 5 rietjes op de rand van de tafel, half over de rand, en zet een lege fles een paar stappen verderop.','Pak een rietje op door het als een snor tussen je neus en bovenlip te klemmen. Geen handen, geen voeten en niet in je mond.','Breng het naar de fles en laat het erin vallen. Wissel na elk rietje af. Valt het onderweg? Leg het terug op de rand van de tafel en probeer opnieuw. De klok stopt als alle 5 rietjes in de fles zitten.'],
@@ -109,13 +109,13 @@ const CH = [
   en:{hint:'Grow a moustache in 3 seconds',name:'Straw Moustache',goal:'Fastest duo to get 5 straws in the bottle',unit:'sec',
    how:['Lay 5 straws on the edge of the table, sticking out halfway, and put an empty bottle a few steps away.','Pick up a straw by clamping it between your nose and upper lip, like a moustache. No hands, no feet, no putting it in your mouth.','Walk it over and drop it into the bottle. Take turns, one straw each. Dropped it? Put it back on the edge of the table and try again. The clock stops when all 5 are in the bottle.'],
    need:'5 straws, an empty bottle'}},
- {id:'c11',dir:-1,timer:0,max:90,
-  nl:{hint:'Picasso, maar dan zonder handen',name:'Mondkunst',goal:'Snelst getekende sneeuwpop',unit:'sec',
-   how:['Leg een vel papier op tafel. Neem een stift in je mond en doe je handen op je rug.','Speler 1 tekent de 3 bollen van een sneeuwpop en legt de stift op tafel. Speler 2 pakt hem met de mond op en tekent 2 ogen, een wortelneus en een hoed.','De klok stopt als de sneeuwpop af is. De groep beslist of het echt een sneeuwpop is.'],
-   need:'2 stiften per team (één per speler), papier'},
-  en:{hint:'Picasso, but hands-free',name:'Mouth Art',goal:'Fastest finished snowman',unit:'sec',
-   how:['Put a sheet of paper on the table. Hold a marker in your mouth. Hands behind your back.','Player 1 draws the 3 snowballs and puts the marker down. Player 2 picks up their own marker with their mouth and adds 2 eyes, a carrot nose and a hat.','The clock stops when the snowman is complete. The group decides if it counts as a snowman.'],
-   need:'2 markers per team (one per player), paper'}},
+ {id:'c16',dir:1,timer:60,letters:true,
+  nl:{hint:'Het hele huis is je speelveld',name:'Letterjacht',goal:'Meeste letters gevonden in 1 minuut',unit:'letters',
+   how:['Tik op “Trek letters”: je krijgt 5 letters, 3 makkelijke en 2 moeilijkere, en de klok van 1 minuut start meteen.','Zoek samen in huis voor elke letter een voorwerp dat ermee begint en leg alles op tafel. Eén voorwerp per letter.','Na 1 minuut tel je hoeveel letters je hebt. De groep keurt de voorwerpen goed: twijfel = stemmen!'],
+   need:'Niets! Alleen een huis vol spullen',kid:'mogen helpen zoeken, dat telt gewoon.'},
+  en:{hint:'The whole house is your playground',name:'Letter Hunt',goal:'Most letters found in 1 minute',unit:'letters',
+   how:['Tap “Draw letters”: you get 5 letters, 3 easy and 2 harder ones, and the 1-minute clock starts straight away.','Search the house together for an object starting with each letter and put everything on the table. One object per letter.','After 1 minute, count how many letters you found. The group approves the objects: in doubt, vote!'],
+   need:'Nothing! Just a house full of stuff',kid:'may help search, that counts.'}},
  {id:'c12',dir:-1,timer:0,max:120,
   nl:{hint:'Puffen, blazen en tillen',name:'Ballonlift',goal:'Snelste duo dat alle 6 bekers in elkaar zet',unit:'sec',
    how:['Zet 6 bekers rechtop op een rij. Ieder krijgt een ballon.','Stop je ballon in een beker en blaas hem op tot hij de beker van binnen vastklemt. Til de beker zo op en zet hem in de laatste beker van de rij.','Ga door tot alle 6 bekers in één stapel staan. Raak de bekers nooit met je handen aan. Wissel na elke beker af. Valt er een? Blaas opnieuw en probeer het nog eens.'],
@@ -141,7 +141,9 @@ let api = null, uid = null, myTeam = null, memberKnown = false, got = new Set(),
 let screen = 'welcome', tab = 'game', picking = false, view = null, ask = null, formMode = 'join', photo = null, loginSel = null, podiumSeen = null;
 const HOSTKEY = 'nye-host:' + PARTY;
 let hostOk = (() => { try { return localStorage.getItem(HOSTKEY) === '1' } catch { return false } })();
-let editRes = false, peek = false;
+let editRes = false, peek = false, LT = {cid: null, arr: []};
+const EASY = ['B', 'K', 'S', 'T', 'P', 'M', 'L', 'D', 'G', 'H', 'R', 'W'], HARD = ['E', 'I', 'O', 'U', 'J', 'V', 'Z', 'N', 'F'];
+const pickN = (a, n) => [...a].sort(() => Math.random() - .5).slice(0, n);
 let T0 = {cid:null, run:false, t0:0, acc:0, last:-1}, AC = null, wake = null;
 const mine = new Set();
 
@@ -200,9 +202,9 @@ async function initDemo(){
   let o = null; try { o = JSON.parse(localStorage.getItem('nye-demo') || 'null') } catch {}
   if (!o) {
     const now = Date.now(), seed = [['td1', 'De Middernachtknallers', ['Anna', 'Bas', 'Lotte']], ['td2', 'Bubbels & Co', ['Sanne', 'Tim']], ['td3', 'Team Oliebol', ['Mark', 'Eva']]];
-    o = {teams: {}, rounds: {c1: {at: now - 3e6, done: true}, c11: {at: now - 2e6, done: true}}, scores: {}, game: {status: {started: true, at: now - 4e6}}};
+    o = {teams: {}, rounds: {c1: {at: now - 3e6, done: true}, c2: {at: now - 2e6, done: true}}, scores: {}, game: {status: {started: true, at: now - 4e6}}};
     for (const [id, name, players] of seed) o.teams[id] = {name, players, photo: '', pinHash: await pinHash(id, '1111'), at: now - 4e6 + seed.findIndex(s => s[0] === id)};
-    [['c1', 'td1', 7], ['c1', 'td2', 9], ['c1', 'td3', 4], ['c11', 'td1', 39.5], ['c11', 'td2', 61], ['c11', 'td3', 48.2]].forEach(([cid, tid, v]) => o.scores[cid + '_' + tid] = {cid, tid, v});
+    [['c1', 'td1', 7], ['c1', 'td2', 9], ['c1', 'td3', 4], ['c2', 'td1', 39.5], ['c2', 'td2', 61], ['c2', 'td3', 48.2]].forEach(([cid, tid, v]) => o.scores[cid + '_' + tid] = {cid, tid, v});
   }
   COLS.forEach(c => S[c] = o[c] || {});
   uid = 'demo'; myTeam = o.me || null; memberKnown = true; COLS.forEach(c => got.add(c));
@@ -331,9 +333,10 @@ function renderCard(){
     const req = required(c), filled = req.filter(tm => scoreOf(c.id, tm.id)), missing = req.length - filled.length;
     h += `<div class="ctop"><button class="back" data-act="peek">${t('toBoard')}</button><span class="n">${t('stepOf', {n: roundNo(c), t: CH.length})}</span></div>`;
     h += `<div class="chero"><div class="hint">“${esc(x.hint)}”</div><h2>${esc(x.name)}</h2><span class="goal">${esc(x.goal)}</span></div>`;
-    h += `<ol class="steps">${x.how.map(y => `<li>${esc(y)}</li>`).join('')}</ol><div class="facts" style="margin-top:14px"><div class="fact"><b>${t('youNeed')}</b><span>${esc(x.need)}</span></div>${x.kid ? `<div class="fact"><b>${t('minis')}</b><span>${esc(x.kid)}</span></div>` : ''}</div>`;
+    h += `<ol class="steps">${x.how.map(y => `<li>${esc(y)}</li>`).join('')}</ol><div class="facts" style="margin-top:14px"><div class="fact"><b>${t('youNeed')}</b><span>${esc(x.need)}</span></div>${x.kid ? `<div class="fact"><b>${t('minis')}</b><span>${esc(x.kid)}</span></div>` : ''}${x.safe ? `<div class="fact" style="color:var(--yel)"><b>⚠️</b><span>${esc(x.safe)}</span></div>` : ''}</div>`;
     if (!c.notimer) h += `<div class="timer"><div id="tclock"></div><div class="bs"><button class="btn" data-act="tgo" id="tgo"></button><button class="ghost" data-act="treset">${t('reset')}</button></div><p>${c.timer ? t('countdownTxt') : t('maxTxt', {m: fmt(c.max)})}</p></div>`;
     else h += '<div style="height:22px"></div>';
+    if (c.letters) h += `<div class="letters"><div class="lt">${LT.cid === c.id ? LT.arr.map((l, i) => `<span class="${i > 2 ? 'hard' : ''}">${l}</span>`).join('') : '<span>?</span><span>?</span><span>?</span><span>?</span><span>?</span>'}</div><button class="btn co wide" data-act="draw">${LT.cid === c.id ? t('drawAgain') : t('draw')}</button></div>`;
     h += `<div class="entry"><h3>${hostOk ? t('enterTitle') : t('yourResult')}</h3><p class="sub">${hostOk ? t('hostEnters') + ' ' : ''}${winTxt(c)}</p>`;
     if (hostOk) h += teamList().map(tm => scoreRow(c, tm)).join('');
     else if (m) { const s = scoreOf(c.id, m.id); h += `<div class="mine"><label class="unitbox"><input id="myscore" inputmode="decimal" value="${s ? num(s.v) : ''}" placeholder="0" aria-label="${t('yourResult')}"><span>${esc(x.unit)}</span></label><button class="btn" data-act="savemine">${t('save')}</button></div>${s ? (pendingDocs.has('scores/' + c.id + '_' + m.id) ? `<p class="saved wait">${t('savedLocal', {v: num(s.v) + ' ' + esc(x.unit)})}</p>` : `<p class="saved">${t('savedAs', {v: num(s.v) + ' ' + esc(x.unit)})}</p>`) : ''}` }
@@ -403,7 +406,7 @@ function renderTeamTab(){
 
 function renderRules(on){
   const el = $('#rules'); el.hidden = !on; if (!on) { el.innerHTML = ''; return }
-  el.innerHTML = `<div class="in"><div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px"><h2 style="font-size:clamp(34px,9vw,46px);color:var(--ch)">${t('rulesTitle')}</h2><button class="ghost" data-act="rulesclose">${t('close')}</button></div>${CH.map((c, i) => { const x = L(c); return `<div class="rc"><div class="hint">${i + 1} · “${esc(x.hint)}”</div><h3>${esc(x.name)}</h3><span class="goal">${esc(x.goal)}</span><ol>${x.how.map(y => `<li>${esc(y)}</li>`).join('')}</ol><div class="facts"><div class="fact"><b>${t('youNeed')}</b><span>${esc(x.need)}</span></div>${x.kid ? `<div class="fact"><b>${t('minis')}</b><span>${esc(x.kid)}</span></div>` : ''}<div class="fact"><b>${t('scoreIn')}</b><span>${esc(x.unit)} · ${c.dir > 0 ? t('highest') : t('lowest')} ${t('wins')} · ${c.max ? t('maxShort', {m: fmt(c.max)}) : t('attempts4')}</span></div></div></div>` }).join('')}<button class="btn" data-act="rulesclose" style="width:100%;min-height:52px">${t('close')}</button></div>`;
+  el.innerHTML = `<div class="in"><div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px"><h2 style="font-size:clamp(34px,9vw,46px);color:var(--ch)">${t('rulesTitle')}</h2><button class="ghost" data-act="rulesclose">${t('close')}</button></div>${CH.map((c, i) => { const x = L(c); return `<div class="rc"><div class="hint">${i + 1} · “${esc(x.hint)}”</div><h3>${esc(x.name)}</h3><span class="goal">${esc(x.goal)}</span><ol>${x.how.map(y => `<li>${esc(y)}</li>`).join('')}</ol><div class="facts"><div class="fact"><b>${t('youNeed')}</b><span>${esc(x.need)}</span></div>${x.kid ? `<div class="fact"><b>${t('minis')}</b><span>${esc(x.kid)}</span></div>` : ''}${x.safe ? `<div class="fact" style="color:var(--yel)"><b>⚠️</b><span>${esc(x.safe)}</span></div>` : ''}<div class="fact"><b>${t('scoreIn')}</b><span>${esc(x.unit)} · ${c.dir > 0 ? t('highest') : t('lowest')} ${t('wins')} · ${c.max ? t('maxShort', {m: fmt(c.max)}) : t('attempts4')}</span></div></div></div>` }).join('')}<button class="btn" data-act="rulesclose" style="width:100%;min-height:52px">${t('close')}</button></div>`;
 }
 
 function renderLogin(){
@@ -549,6 +552,7 @@ document.addEventListener('click', e => {
     peek(){ peek = true; render(); scrollTo(0, 0) },
     tocur(){ peek = false; view = null; render(); scrollTo(0, 0) },
     savemine(){ saveMine() },
+    draw(){ const c = current() || CH.find(x => x.id === view); if (!c) return; LT = {cid: c.id, arr: [...pickN(EASY, 3), ...pickN(HARD, 2)]}; T0 = {cid: c.id, run: true, t0: performance.now(), acc: 0, last: -1}; beep(660, .12); keepAwake(true); renderCard() },
     editres(){ editRes = !editRes; renderCard() },
     view(){ view = a.dataset.c; render(); scrollTo(0, 0) },
     backhome(){ view = null; editRes = false; render(); scrollTo(0, 0) },
